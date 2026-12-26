@@ -13,6 +13,7 @@
 | [**拼豆图纸生成器**](https://github.com/moonlit111/PerlerBeadsBlueprintGenerator) | 拼豆图纸生成与在线编辑器 | `JavaScript` `Canvas` | [体验 ↗](https://moonlit111.github.io/PerlerBeadsBlueprintGenerator/) |
 | [**sql-coach**](https://github.com/moonlit111/sql-coach) | 基于 LLM Agent 的纯前端 SQL 交互式学习系统 | `JavaScript` `Agent` | [体验 ↗](https://moonlit111.github.io/sql-coach/) |
 | [**三维弹球复刻**](https://github.com/moonlit111/WinXPSpaceCadetPinball) | Windows XP 经典三维弹球网页复刻版 | `WebAssembly` `JS` | [试玩 ↗](https://moonlit111.github.io/WinXPSpaceCadetPinball/) |
+| [**密室解谜合集**](https://github.com/moonlit111/EscapeRoomArcade) | 《逃脱本色》和《密室逃脱》中文高清网页版，支持鼠标和触屏 | `JavaScript` `Canvas` | [试玩 ↗](https://moonlit111.github.io/EscapeRoomArcade/) |
 
 <br />
 
